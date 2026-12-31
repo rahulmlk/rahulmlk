@@ -8,130 +8,82 @@
 
 <div align="center">
 
-### NGS & Genomics | Systems Biology | Structural Bioinformatics | Computational Drug Discovery
-
-*Turning biological questions into computational insights.*
-
-<br>
+### Bioinformatics | Computational Biology | Genomics | Structural Biology
 
 <a href="https://www.linkedin.com/in/rahul-mallick-7822b9122/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-
-</div>
-
----
-
-## 🧬 About Me
-
-I am a **Bioinformatics Researcher** working at the intersection of **transcriptomics, systems biology, structural biology, molecular dynamics, and computational drug discovery**.
-
-My doctoral research focused on **West Nile Virus**, integrating host transcriptomics, molecular modelling, molecular dynamics, immunoinformatics, and vaccine design.
-
-**PhD thesis submitted · awaiting defense**
-
-I am interested in applying computational approaches to broader problems in **genomics, multi-omics, translational research, and therapeutic discovery**.
-
----
-
-## 🔬 Research Interests
-
-<div align="center">
-
-| 🧬 **Genomics & Systems Biology** | 🧪 **Structural Bioinformatics** | 💊 **Therapeutic Discovery** |
-| :-------------------------------: | :------------------------------: | :--------------------------: |
-|          Transcriptomics          |         Protein Modelling        |       Target Discovery       |
-|              RNA-seq              |        Molecular Dynamics        |       Virtual Screening      |
-|          Pathway Analysis         |         Molecular Docking        |       Immunoinformatics      |
-|          Network Biology          |        Structural Analysis       |        Vaccine Design        |
+<a href="https://github.com/rahulmlk">
+<img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🛠️ Technical Toolkit
+## About
 
-*Tools and software I have used across my repositories and research.*
+I am a **Bioinformatics Researcher** with doctoral research experience in computational biology at the **Department of Bioinformatics, Pondicherry University**. My research integrates transcriptomics, systems biology, structural bioinformatics, molecular dynamics, immunoinformatics, and computational approaches to therapeutic and vaccine target discovery.
 
-### Programming & Data
+My PhD research focused on **West Nile Virus (WNV)**, combining host transcriptome analysis with investigations of viral proteins and computational vaccine design.
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-</p>
+**PhD thesis submitted; awaiting defense.**
 
-**Python:** `Biopython` · `MDAnalysis` · `pandas` · `NumPy` · `Matplotlib` · `pytest`
-**R / Bioconductor:** `DESeq2` · `apeglm` · `GSVA` · `clusterProfiler` · `ggplot2`
-
-### Workflows, Reproducibility & Environments
-
-<p>
-<img src="https://img.shields.io/badge/Nextflow-3A3A3A?style=flat-square&logo=nextflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Snakemake-039475?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-`Nextflow DSL2` · `Snakemake` · `Docker` · `Singularity` · `Conda` · `AWS Batch` · `GitHub Actions CI`
-
-### NGS, Genomics & Variant Analysis
-
-`FastQC` · `fastp` · `MultiQC` · `STAR` · `featureCounts` · `BWA-MEM` · `SAMtools` · `BCFtools` · `SRA Toolkit` · `IGV`
-
-### Transcriptomics & Pathway Analysis
-
-`DESeq2` · `apeglm` · `GSVA` · `clusterProfiler` (GO, KEGG) · `MSigDB Hallmark` · `PCA` · `Heatmaps`
-
-### Structural Biology & Molecular Simulation
-
-`GROMACS` · `AutoDock` · `MODELLER` · `MDAnalysis` · `ClusPro` · `trRosetta` · `GalaxyRefine2` · `ProSA-web`
-
-### Immunoinformatics & Vaccine Design
-
-`IEDB` · `VaxiJen` · `AllerTOP` · `ToxinPred` · `C-ImmSim` · `NCBI` · `UniProt`
+I am interested in applying bioinformatics and computational biology approaches to genomics, multi-omics, and biomedical research.
 
 ---
 
-## 🚀 Featured Projects
+## Research Areas
+
+- **Transcriptomics and genomics:** RNA-seq analysis, differential gene expression, pathway enrichment, and host-response profiling.
+- **Systems biology:** Protein-protein interaction networks, functional interpretation, and pathway-level analysis.
+- **Structural bioinformatics:** Protein modelling, molecular docking, and structural analysis.
+- **Molecular dynamics:** Biomolecular simulation and trajectory analysis using GROMACS and MDAnalysis.
+- **Immunoinformatics:** Epitope analysis and computational multi-epitope vaccine design.
+- **Computational therapeutic discovery:** Target assessment and virtual screening.
+
+---
+
+## Technical Skills
+
+**Programming and data analysis:** Python, R, Bash, pandas, NumPy, Matplotlib, Biopython
+
+**Transcriptomics and bioinformatics:** DESeq2, apeglm, GSVA, clusterProfiler, FastQC, MultiQC, STAR, featureCounts
+
+**Structural biology and molecular simulation:** GROMACS, AutoDock, MODELLER, MDAnalysis
+
+**Genomics and sequence analysis:** BWA-MEM, SAMtools, BCFtools, SRA Toolkit, IGV
+
+**Workflow and computing environments:** Linux, Git, Nextflow (workflow development and ongoing learning), Conda
+
+**Additional exposure:** WGS/WES analysis; QIIME 2, MetaPhlAn, and HUMAnN through hands-on training.
+
+---
+
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧬 WNV Host Transcriptomics
+### WNV Host Transcriptomics
 
-Reproducible RNA-seq workflow for investigating host transcriptional responses to **West Nile Virus infection and interferon signalling**.
+RNA-seq analysis of host responses to West Nile Virus infection and interferon-related conditions, including differential expression, pathway analysis, and interpretation of antiviral response signatures.
 
-**Tools**
-
-`Nextflow DSL2` `FastQC` `MultiQC` `STAR` `featureCounts` `DESeq2` `apeglm` `GSVA` `clusterProfiler` `Docker` `Singularity`
-
-<br>
+**Tools:** R, DESeq2, apeglm, GSVA, clusterProfiler, STAR, featureCounts
 
 <a href="https://github.com/rahulmlk/nextflow-transcriptomics">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
-### 💉 WNV Multi-Epitope Vaccine
+### WNV Multi-Epitope Vaccine
 
-Computational pipeline accompanying published research on **multi-epitope vaccine design against West Nile Virus**.
+Computational research on a multi-epitope vaccine candidate targeting the non-structural proteins NS1 and NS4B of West Nile Virus.
 
-**Tools**
-
-`Python` `Biopython` `pytest` `GitHub Actions` `IEDB` `VaxiJen` `AllerTOP` `ToxinPred` `trRosetta` `GalaxyRefine2` `ProSA-web` `ClusPro` `GROMACS` `C-ImmSim`
-
-<br>
+**Tools and methods:** Immunoinformatics, structural modelling, molecular docking, molecular dynamics, and immune simulation.
 
 <a href="https://github.com/rahulmlk/wnv-mesv-vaccine">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
@@ -139,73 +91,31 @@ Computational pipeline accompanying published research on **multi-epitope vaccin
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🧪 Integrated WNV Computational Biology
+### Integrated WNV Computational Biology
 
-Integrated computational analysis combining **transcriptomics, structural biology, molecular simulation and therapeutic target discovery**.
+Research integrating host transcriptomics, viral protein structural analysis, molecular simulation, and computational therapeutic target discovery.
 
-**Tools**
-
-`Python` `R` `Biopython` `MDAnalysis` `pandas` `Matplotlib` `DESeq2` `GSVA` `ggplot2` `STAR` `featureCounts` `GROMACS`
-
-<br>
+**Tools:** Python, R, Biopython, MDAnalysis, DESeq2, GSVA, GROMACS
 
 <a href="https://github.com/rahulmlk/rahul-mallick-integrated_project_wnv">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🧬 Multi-Omics Pipeline
+### E. coli Variant Discovery
 
-Nextflow-based workflow demonstrating **reproducible multi-omics analysis**.
+A bioinformatics workflow for sequence-read processing, alignment, and bacterial variant analysis.
 
-**Tools**
-
-`Nextflow DSL2` `Snakemake` `R` `Bioconductor` `DESeq2` `MSigDB Hallmark` `Docker` `AWS Batch`
-
-<br>
-
-<a href="https://github.com/rahulmlk/multi-omics-pipeline-nf">
-<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🦠 E. coli Variant Discovery
-
-Computational workflow for **genomic sequence analysis and bacterial variant discovery**.
-
-**Tools**
-
-`FastQC` `fastp` `MultiQC` `BWA-MEM` `SAMtools` `BCFtools` `SRA Toolkit` `IGV` `Conda` `Bash`
-
-<br>
+**Tools:** FastQC, fastp, MultiQC, BWA-MEM, SAMtools, BCFtools, SRA Toolkit
 
 <a href="https://github.com/rahulmlk/ecoli-variant-discovery">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧰 Computational Tools
-
-Selected computational utilities and scripts supporting bioinformatics and molecular research workflows.
-
-**Focus**
-
-`Scientific Programming` `Data Processing` `Automation`
 
 </td>
 </tr>
@@ -213,59 +123,21 @@ Selected computational utilities and scripts supporting bioinformatics and molec
 
 ---
 
-## 📚 Selected Publication
+## Selected Publication
 
-### *Artificial Intelligence, Structural and Immunoinformatics Driven Multi Epitope Vaccine Design Targeting Non Structural Proteins of West Nile Virus*
+**Mallick R., Sethi G., Sethi S., Hwang J.H., Krishna R. (2025).** *Artificial intelligence, structural, and immunoinformatics-driven multi-epitope vaccine design targeting non-structural proteins of West Nile Virus.*
 
-**Mallick R., Sethi G., Sethi S., Hwang J.H., Krishna R.**
+*In Silico Pharmacology.*
 
-*In Silico Pharmacology · 2025*
-
-<a href="https://doi.org/10.1007/s40203-025-00459-6">
-<img src="https://img.shields.io/badge/DOI-10.1007%2Fs40203--025--00459--6-2E7D32?style=flat-square"/>
-</a>
+[https://doi.org/10.1007/s40203-025-00459-6](https://doi.org/10.1007/s40203-025-00459-6)
 
 ---
 
-## 🌱 Currently Exploring
+## Connect
+
+I welcome opportunities for research collaboration and discussions in bioinformatics, computational biology, genomics, structural biology, and therapeutic discovery.
 
 <div align="center">
-
-`Reproducible Bioinformatics`
-  ·  
-`Genomics`
-  ·  
-`Transcriptomics`
-  ·  
-`Multi-Omics`
-  ·  
-`Translational Bioinformatics`
-  ·  
-`Computational Therapeutic Discovery`
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rahulmlk&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulmlk&layout=compact&hide_border=true&langs_count=8&theme=transparent" height="165"/>
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-**Bioinformatics · Computational Biology · Genomics · Structural Biology · Drug Discovery**
-
-<br><br>
 
 <a href="https://www.linkedin.com/in/rahul-mallick-7822b9122/">
 <img src="https://img.shields.io/badge/LinkedIn-Rahul%20Mallick-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
@@ -273,10 +145,6 @@ Selected computational utilities and scripts supporting bioinformatics and molec
 
 </div>
 
-<br>
-
 <div align="center">
-
-<sub>Building computational approaches to understand biology and accelerate discovery.</sub>
-
+<sub>Computational approaches to understanding biological systems.</sub>
 </div>
