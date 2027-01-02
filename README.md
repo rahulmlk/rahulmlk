@@ -66,6 +66,8 @@ Areas of work include:
 
 **Programming and data analysis:** Python, R, Bash, pandas, NumPy, Matplotlib, Biopython
 
+**Statistical analysis and modelling:** IBM SPSS Statistics, statistical modelling, data analysis, and interpretation
+
 **Transcriptomics and bioinformatics:** DESeq2, apeglm, GSVA, clusterProfiler, FastQC, MultiQC, STAR, featureCounts
 
 **Structural biology and molecular simulation:** GROMACS, AutoDock, MODELLER, MDAnalysis
